@@ -6,9 +6,25 @@
 
 Hover over a word in a game, subtitle or desktop app and press **Alt + Q**. GlintLingo uses Windows OCR to read the text near the pointer. It translates a standalone word or the sentence containing it, highlights the matching phrase and shows a dictionary entry in the same overlay.
 
-For example, point at **train** in “The last train leaves at midnight.” With English to Russian selected, the overlay highlights **поезд** inside the translated line. No copying, pausing to draw a box, or switching windows.
+## GTA San Andreas: “Ah shit, here we go again.”
+
+<a href="https://odinrazdva.github.io/glintlingo-screen-translator/#art"><img src="docs/san-andreas.png" width="680" alt="CJ in the alley in GTA San Andreas. Click to try the interactive subtitle demo."></a>
+
+**[Try the interactive demo](https://odinrazdva.github.io/glintlingo-screen-translator/#art)** · [Frame source](https://imgflip.com/memetemplate/184259525/GTA-San-Andreas-Ah-shit-here-we-go-again)
+
+Hover over **again** in the subtitles to see how it fits into the Russian translation. Then move to **here** to see the whole expression.
+
+> Ah shit, here we go **again**.<br>
+> Вот чёрт, **опять** всё сначала.
+
+**again** means *снова* or *ещё раз*. The web demo uses prepared examples. In the Windows app, point at a word and press **Alt + Q** to translate with your chosen model.
+
+<details>
+<summary>See the Windows dictionary overlay</summary>
 
 ![English game dialogue translated into Russian with a definition of train](docs/preview.png)
+
+</details>
 
 ## How to translate game dialogue on Windows
 
