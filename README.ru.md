@@ -4,25 +4,11 @@
 
 Наведите мышь на слово и нажмите **Alt + Q**. Если слово стоит отдельно, GlintLingo переведёт его. Если оно встречается в предложении, программа покажет перевод предложения и подсветит соответствующее слово. Ниже появятся начальная форма, перевод и толкование на языке оригинала.
 
-## GTA San Andreas: «Ah shit, here we go again.»
-
-<a href="https://odinrazdva.github.io/glintlingo-screen-translator/ru/#art"><img src="docs/san-andreas.png" width="680" alt="Си-Джей в переулке в GTA San Andreas. Нажмите на кадр, чтобы попробовать перевод субтитров."></a>
+<a href="https://odinrazdva.github.io/glintlingo-screen-translator/ru/#art"><img src="docs/gta-translation.png" width="850" alt="Си-Джей в переулке в GTA San Andreas. Нажмите на кадр, чтобы попробовать перевод субтитров."></a>
 
 **[Попробовать перевод на сайте](https://odinrazdva.github.io/glintlingo-screen-translator/ru/#art)** · [Источник кадра](https://imgflip.com/memetemplate/184259525/GTA-San-Andreas-Ah-shit-here-we-go-again)
 
-Наведите курсор на **again** в субтитрах. В переводе подсветится **опять**. А если навести на **here**, увидите значение всего выражения *here we go again*.
-
-> Ah shit, here we go **again**.<br>
-> Вот чёрт, **опять** всё сначала.
-
-В словаре для **again** есть ещё два варианта перевода, *снова* и *ещё раз*. На сайте показаны готовые примеры. В игре наведите курсор на слово и нажмите **Alt + Q**, чтобы получить перевод от выбранной модели.
-
-<details>
-<summary>Как выглядит окно словаря в Windows</summary>
-
-![Перевод предложения и словарная статья](docs/preview.png)
-
-</details>
+В демо на сайте наведите курсор на **again**, чтобы увидеть перевод слова, или на **here**, чтобы разобрать выражение целиком. В примере используются готовые переводы.
 
 ## Первый запуск
 
