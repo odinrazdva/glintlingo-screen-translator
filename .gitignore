@@ -1,0 +1,9 @@
+*.bin
+*.tmp
+*.log
+*.exe
+*.pdb
+.env*
+.vs/
+obj/
+bin/
