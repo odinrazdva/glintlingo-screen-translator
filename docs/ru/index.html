@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GlintLingo | Экранный переводчик для игр на Windows</title><meta name="description" content="Наведите курсор на слово и нажмите Alt+Q. GlintLingo распознаёт субтитры и показывает перевод реплики и значение слова поверх игры на Windows.">
+<meta name="theme-color" content="#10151e"><link rel="canonical" href="https://odinrazdva.github.io/glintlingo-screen-translator/ru/">
+<link rel="alternate" hreflang="en" href="https://odinrazdva.github.io/glintlingo-screen-translator/"><link rel="alternate" hreflang="ru" href="https://odinrazdva.github.io/glintlingo-screen-translator/ru/"><link rel="alternate" hreflang="x-default" href="https://odinrazdva.github.io/glintlingo-screen-translator/">
+<meta property="og:title" content="GlintLingo | Экранный переводчик для игр на Windows"><meta property="og:description" content="Наведите курсор на слово и нажмите Alt+Q. GlintLingo распознаёт субтитры и показывает перевод реплики и значение слова поверх игры на Windows."><meta property="og:image" content="https://odinrazdva.github.io/glintlingo-screen-translator/san-andreas.png"><meta property="og:url" content="https://odinrazdva.github.io/glintlingo-screen-translator/ru/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.png"><link rel="stylesheet" href="../style.css"><script src="../demo.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"GlintLingo","operatingSystem":"Windows","applicationCategory":"UtilitiesApplication","url":"https://odinrazdva.github.io/glintlingo-screen-translator/ru/","description":"Наведите курсор на слово и нажмите Alt+Q. GlintLingo распознаёт субтитры и показывает перевод реплики и значение слова поверх игры на Windows.","downloadUrl":"https://github.com/odinrazdva/glintlingo-screen-translator/releases/latest/download/GlintLingo.exe","softwareVersion":"0.1.0","image":"https://odinrazdva.github.io/glintlingo-screen-translator/icon.png","inLanguage":"ru","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+</head><body>
+<header><nav><a class="logo" href="./"><img src="../icon.png" width="39" height="39" alt="">GlintLingo</a>
+<a class="wide" href="#setup">Установка</a><a class="wide" href="#faq">Вопросы</a>
+<a class="gh" href="https://github.com/odinrazdva/glintlingo-screen-translator">GitHub <svg viewBox="0 0 16 16" width="15" height="15"><path d="M3 13 13 3M4 3h9v9" stroke="currentColor" stroke-width="1.7" fill="none"/></svg></a>
+<a class="language" href="../" hreflang="en" lang="en">EN</a></nav></header>
+<main>
+<section class="hero">
+<div class="intro">
+<h1>Переводите диалоги в игре по <span class="keys"><kbd>Alt</kbd> + <kbd>Q</kbd></span></h1>
+<p>Наведите курсор на слово. Перевод всей фразы и значение слова появятся поверх игры.</p>
+<a class="cta" href="https://github.com/odinrazdva/glintlingo-screen-translator/releases/latest/download/GlintLingo.exe"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M0 0h9v9H0zm11 0h9v9h-9zM0 11h9v9H0zm11 0h9v9h-9z"/></svg>Скачать для Windows</a>
+<small><a href="https://github.com/odinrazdva/glintlingo-screen-translator/releases/tag/v0.1.0">v0.1.0</a> · Бесплатно · Интерфейс на русском</small>
+</div>
+<figure>
+<div class="scene">
+<img id="art" src="../san-andreas.png" width="1280" height="720" alt="Си-Джей в GTA San Andreas. Ah shit, here we go again." fetchpriority="high">
+<div class="sample">Интерактивный пример</div>
+<div class="subtitle" lang="en"><button title="Ah" aria-label="Ah" data-i="0" aria-pressed="false"></button><button title="shit" aria-label="shit" data-i="1" aria-pressed="false"></button><button title="here" aria-label="here" data-i="2" aria-pressed="false"></button><button title="we" aria-label="we" data-i="3" aria-pressed="false"></button><button title="go" aria-label="go" data-i="4" aria-pressed="false"></button><button title="again" aria-label="again" data-i="5" aria-pressed="true"></button></div>
+<div class="translation" aria-live="polite" lang="ru"><div id="phrase">Вот чёрт, <mark>опять</mark> всё сначала.</div><div class="definition"><b id="word" lang="en">again</b><span id="meaning">снова, ещё раз</span></div></div></div>
+<figcaption><span>Наведите курсор на слово в субтитрах</span>
+<a href="https://imgflip.com/memetemplate/184259525/GTA-San-Andreas-Ah-shit-here-we-go-again">GTA: San Andreas ↗</a></figcaption>
+</figure>
+</section>
+<section id="setup" class="section">
+<div><h2>Первый перевод</h2>
+<ol>
+<li><h3>Запустите GlintLingo.exe</h3>Скачайте приложение с GitHub. Оно работает без установки. Сборка проверена на 64-разрядной Windows 11.</li>
+<li><h3>Подключите модель</h3>На вкладке «Подключение» укажите свой ключ OpenRouter, DeepSeek или OpenAI либо выберите локальную модель. Облачные запросы могут быть платными.</li>
+<li><h3>Выберите языки</h3>На вкладке «Основное» выберите языки и нажмите «Сохранить и свернуть». Наведите курсор на реплику в игре и нажмите Alt + Q.</li>
+</ol></div>
+<img loading="lazy" width="506" height="526" src="../settings.png" alt="Языки и горячие клавиши в настройках GlintLingo">
+</section>
+<section class="section" id="faq"><div><h2>Вопросы</h2><a href="https://github.com/odinrazdva/glintlingo-screen-translator/issues">Сообщить об ошибке</a></div>
+<div><details><summary>Можно переводить без интернета?</summary><p>Да. Заранее загрузите модель в Ollama или LM Studio, запустите локальный сервер и впишите название модели на вкладке «Подключение». Облачным сервисам нужен интернет.</p></details><details><summary>Сколько это стоит?</summary><p>Приложение можно скачать бесплатно. В GlintLingo нет дневного лимита переводов. При использовании облачной модели действуют тарифы и ограничения выбранного сервиса.</p></details><details><summary>Что отправляется на сервер?</summary><p>Windows распознаёт текст на компьютере. Выбранный сервис получает распознанный текст и инструкцию по переводу. Не нажимайте сочетание клавиш над личными данными.</p></details><details><summary>Какие языки доступны?</summary><p>Для перевода доступно 20 языков. Список языков оригинала зависит от установленных пакетов распознавания Windows. Интерфейс программы на русском.</p></details><details><summary>Что делать, если Alt+Q занято или текст не виден?</summary><p>Если клавиши заняты, попробуйте Alt+Shift+Q. Если текст плохо читается, включите оконный режим без рамок или нажмите Alt+Shift+A и выделите область. Декоративные шрифты могут мешать распознаванию.</p></details></div></section>
+</main>
+<footer><strong>GlintLingo</strong><a href="https://github.com/odinrazdva/glintlingo-screen-translator/blob/main/README.ru.md">Инструкция</a><a href="https://github.com/odinrazdva/glintlingo-screen-translator/releases">Версии</a><a href="https://github.com/odinrazdva/glintlingo-screen-translator">GitHub</a></footer>
+</body></html>
